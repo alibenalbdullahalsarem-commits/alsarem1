@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الصفحة الرئيسية - واجهة الدار الخيرية</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+</head>
+<body>
+    <div id="home-page" class="page active">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo-section">
+                    <img src="logo.jpg" alt="شعار الدار" class="nav-logo">
+                    <span class="nav-title">واجهة الدار الخيرية</span>
+                </div>
+                <div class="nav-buttons">
+                    <button class="btn btn-secondary" onclick="goToDashboard()">لوحة الإدارة</button>
+                    <button class="btn btn-danger" onclick="handleLogout()">تسجيل الخروج</button>
+                </div>
+            </div>
+        </nav>
+
+        <div class="home-content">
+            <div class="left-sidebar">
+                <div class="support-card">
+                    <h3>ادعمنا</h3>
+                    <button class="btn btn-success" onclick="goToSupport()">عرض طرق التبرع</button>
+                </div>
+
+                <div class="social-card">
+                    <h3>تابعنا</h3>
+                    <a href="https://whatsapp.com/channel/0029Vb944cd42DciPVu5jS2x" target="_blank" class="social-btn whatsapp">
+                        <span>واتساب</span>
+                    </a>
+                    <a href="https://www.facebook.com/share/1BtGRP4Amc/" target="_blank" class="social-btn facebook">
+                        <span>فيسبوك</span>
+                    </a>
+                    <a href="https://youtube.com/channel/UC_SxXE6Eq8BiW82yfXJylfQ?si=0_LN3jvSsrJ6byL_" target="_blank" class="social-btn youtube">
+                        <span>يوتيوب</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="main-content">
+                <div class="registration-card">
+                    <h2>نموذج التسجيل عن بعد</h2>
+                    <p class="subtitle">يرجى ملء جميع الحقول المطلوبة بشكل صحيح</p>
+
+                    <form id="registration-form" onsubmit="handleRegistration(event)">
+                        <!-- الاسم -->
+                        <div class="form-group">
+                            <label for="name">الاسم الكامل <span class="required">*</span></label>
+                            <input type="text" id="name" placeholder="أدخل اسمك الكامل" required>
+                            <span class="error-message" id="name-error"></span>
+                        </div>
+
+                        <!-- المحافظة -->
+                        <div class="form-group">
+                            <label for="governorate">المحافظة <span class="required">*</span></label>
+                            <select id="governorate" onchange="updateDistricts()" required>
+                                <option value="">اختر المحافظة</option>
+                            </select>
+                            <span class="error-message" id="governorate-error"></span>
+                        </div>
+
+                        <!-- المديرية -->
+                        <div class="form-group">
+                            <label for="district">المديرية <span class="required">*</span></label>
+                            <select id="district" required>
+                                <option value="">اختر المديرية</option>
+                            </select>
+                            <span class="error-message" id="district-error"></span>
+                        </div>
+
+                        <!-- السكن الحالي -->
+                        <div class="form-group">
+                            <label for="address">السكن الحالي <span class="required">*</span></label>
+                            <input type="text" id="address" placeholder="أدخل عنوانك الحالي" required>
+                            <span class="error-message" id="address-error"></span>
+                        </div>
+
+                        <!-- رقم الهاتف -->
+                        <div class="form-group">
+                            <label for="phone">رقم الهاتف <span class="required">*</span></label>
+                            <input type="tel" id="phone" placeholder="أدخل رقم الهاتف" required>
+                            <span class="error-message" id="phone-error"></span>
+                        </div>
+
+                        <!-- البريد الإلكتروني -->
+                        <div class="form-group">
+                            <label for="email">البريد الإلكتروني (اختياري)</label>
+                            <input type="email" id="email" placeholder="أدخل بريدك الإلكتروني">
+                            <span class="error-message" id="email-error"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-large">تسجيل</button>
+                    </form>
+
+                    <!-- رسالة النجاح -->
+                    <div id="success-message" class="success-message hidden">
+                        <div class="success-content">
+                            <div class="success-icon">✓</div>
+                            <h3>تم تسجيلك بنجاح!</h3>
+                            <p>شكراً لك على التسجيل في الدار الخيرية لتعليم القرآن الكريم</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

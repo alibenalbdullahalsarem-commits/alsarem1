@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة الإدارة - واجهة الدار الخيرية</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+</head>
+<body>
+    <div id="dashboard-page" class="page active">
+        <nav class="navbar">
+            <div class="nav-container">
+                <button class="btn btn-secondary" onclick="goToHome()">العودة</button>
+                <span class="nav-title">لوحة الإدارة</span>
+                <button class="btn btn-danger" onclick="handleLogout()">تسجيل الخروج</button>
+            </div>
+        </nav>
+
+        <div class="dashboard-content">
+            <h1>لوحة الإدارة</h1>
+
+            <!-- الإحصائيات -->
+            <div class="stats-container">
+                <div class="stat-card">
+                    <h3>إجمالي التسجيلات</h3>
+                    <p class="stat-number" id="total-registrations">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>التسجيلات اليوم</h3>
+                    <p class="stat-number" id="today-registrations">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>معدل التسجيل</h3>
+                    <p class="stat-number" id="registration-rate">0.0</p>
+                </div>
+            </div>
+
+            <!-- جدول التسجيلات -->
+            <div class="table-container">
+                <div class="table-header">
+                    <h2>قائمة التسجيلات</h2>
+                    <button class="btn btn-success" onclick="exportToCSV()">تصدير البيانات</button>
+                </div>
+
+                <table class="registrations-table">
+                    <thead>
+                        <tr>
+                            <th>الاسم</th>
+                            <th>المحافظة</th>
+                            <th>المديرية</th>
+                            <th>الهاتف</th>
+                            <th>البريد الإلكتروني</th>
+                            <th>التاريخ</th>
+                            <th>الإجراءات</th>
+                        </tr>
+                    </thead>
+                    <tbody id="registrations-tbody">
+                        <tr>
+                            <td colspan="7" class="no-data">لا توجد تسجيلات حتى الآن</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

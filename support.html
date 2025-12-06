@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ادعمنا - واجهة الدار الخيرية</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+</head>
+<body>
+    <div id="support-page" class="page active">
+        <nav class="navbar">
+            <div class="nav-container">
+                <button class="btn btn-secondary" onclick="goToHome()">العودة</button>
+                <span class="nav-title">ادعمنا</span>
+                <div></div>
+            </div>
+        </nav>
+
+        <div class="support-content">
+            <div class="support-header">
+                <img src="logo.jpg" alt="شعار الدار" class="support-logo">
+                <h1>ادعمنا</h1>
+                <p>ساهم معنا في نشر تعليم القرآن الكريم وتحفيظه للأجيال</p>
+            </div>
+
+            <div class="support-container">
+                <!-- أرقام التبرع -->
+                <div class="support-card-large">
+                    <h2>📱 أرقام التبرع</h2>
+                    <p>يمكنك التبرع من خلال الأرقام التالية عبر تحويل برقم:</p>
+
+                    <div class="donation-numbers">
+                        <div class="donation-item">
+                            <label>رقم التبرع 1</label>
+                            <div class="donation-box">
+                                <span class="donation-number">967 771 234 567</span>
+                                <button class="btn-copy" onclick="copyToClipboard('967 771 234 567')">نسخ</button>
+                            </div>
+                        </div>
+
+                        <div class="donation-item">
+                            <label>رقم التبرع 2</label>
+                            <div class="donation-box">
+                                <span class="donation-number">967 772 345 678</span>
+                                <button class="btn-copy" onclick="copyToClipboard('967 772 345 678')">نسخ</button>
+                            </div>
+                        </div>
+
+                        <div class="donation-item">
+                            <label>رقم التبرع 3</label>
+                            <div class="donation-box">
+                                <span class="donation-number">967 773 456 789</span>
+                                <button class="btn-copy" onclick="copyToClipboard('967 773 456 789')">نسخ</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- الحساب البنكي -->
+                <div class="support-card-large">
+                    <h2>🏦 الحساب البنكي</h2>
+                    <p>بيانات الحساب البنكي للتحويل المحلي والدولي:</p>
+
+                    <div class="bank-details">
+                        <div class="bank-item">
+                            <label>اسم البنك</label>
+                            <div class="bank-box">البنك الأهلي اليمني</div>
+                        </div>
+
+                        <div class="bank-item">
+                            <label>اسم صاحب الحساب</label>
+                            <div class="bank-box">الدار الخيرية لتعليم القرآن الكريم</div>
+                        </div>
+
+                        <div class="bank-item">
+                            <label>رقم الحساب</label>
+                            <div class="bank-box">
+                                <span>1234567890</span>
+                                <button class="btn-copy" onclick="copyToClipboard('1234567890')">نسخ</button>
+                            </div>
+                        </div>
+
+                        <div class="bank-item">
+                            <label>IBAN</label>
+                            <div class="bank-box">
+                                <span>YE21 NBKY 0000 0000 0000 0000 0000</span>
+                                <button class="btn-copy" onclick="copyToClipboard('YE21 NBKY 0000 0000 0000 0000 0000')">نسخ</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="support-footer">
+                <p>شكراً لدعمك ومساهمتك في نشر تعليم القرآن الكريم</p>
+                <button class="btn btn-primary" onclick="goToHome()">العودة إلى الصفحة الرئيسية</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
